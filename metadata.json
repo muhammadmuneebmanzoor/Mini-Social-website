@@ -1,0 +1,6 @@
+{
+  "name": "SocialMini",
+  "description": "A mini social media application with user profiles, posts, comments, and a like/follow system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
